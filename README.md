@@ -26,5 +26,5 @@ Final-year engineering student at Mines Nancy (applied math & data science), dua
 
 PyTorch · Python · TypeScript · AWS
 
-[arXiv](https://arxiv.org/abs/2609.16071) · [LinkedIn](https://linkedin.com/in/anton-demasles) · [ORCID](https://orcid.org/0009-0008-0640-6622) · demaslesa@gmail.com
+[arXiv](https://arxiv.org/abs/2609.16071) · [LinkedIn](https://linkedin.com/in/anton-demasles) · [ORCID](https://orcid.org/0009-0008-0640-6622) · anton.demasles2@etu.univ-lorraine.fr
 
